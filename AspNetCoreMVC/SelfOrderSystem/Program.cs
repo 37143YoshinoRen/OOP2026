@@ -16,7 +16,7 @@ builder.Services.AddControllersWithViews();
 // ’Ç‰Á
 builder.Services.AddDbContext<AppDbContext>(
         options => options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"))
-    );
+    ); 
 /////////
 
 builder.Services.AddDistributedMemoryCache(); // Session ‚Ì•Û‘¶—Ìˆæ‚Æ‚µ‚ÄƒAƒvƒŠ‚Ìƒƒ‚ƒŠ‚ğg‚¤
